@@ -1,0 +1,78 @@
+.container{
+    display: flex;
+    width: auto;
+}
+body{
+    background-image: url(background);
+    color: white;
+}
+
+a{
+    text-decoration: none;
+}
+.left{
+    margin: 20px;
+    display: inline-block;
+    width: 50%;
+    padding: 10px;
+    text-align: center;
+    margin-top: 150px;
+}
+.blockElement{
+    display:block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+    height: 35px;
+    width: 250px;
+    border-radius: 7px;
+    border: none;
+    color: rgb(196, 7, 7);
+    padding-left: 14px;
+    margin-left: 30%;
+}
+.create{
+    display:block;
+    margin: 10px;
+    background-color: rgb(36, 4, 4);
+    height: 35px;
+    width: 260.5px;
+    border-radius: 7px;
+    border: none;
+    color: rgb(253, 252, 252);
+    padding: 5px; 
+    box-shadow: 0px 0px 10px 3px rgb(215, 201, 201);
+    margin-left: 30%;
+    text-decoration: none;
+}
+.recovery{
+    margin-left: 100px;
+    font-size: x-small;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(215, 211, 211, 0.978);
+}
+.countine{
+    font-size: x-small;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(215, 211, 211, 0.978);
+    padding-top: 20px;
+    margin-right: 20px;
+}
+.img{
+    width: 15px;
+    height: 20px;
+    display: inline-flex;
+}
+.right{
+    padding: 3px;
+    margin: 10px;
+    width: 50%;
+    justify-content: center;
+    text-align: center;
+    margin-top: 150px;
+}
+.menu{
+    text-align: right;
+    font-size: large;
+    text-decoration: none;
+}
